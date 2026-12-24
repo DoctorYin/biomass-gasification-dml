@@ -1,0 +1,441 @@
+[
+  {
+    "target": "LHV",
+    "model": "AdaBoost",
+    "params": {
+      "n_estimators": 146,
+      "learning_rate": 0.7193736883385673
+    }
+  },
+  {
+    "target": "LHV",
+    "model": "XGBoost",
+    "params": {
+      "learning_rate": 0.034300596211392795,
+      "max_depth": 7,
+      "n_estimators": 329,
+      "subsample": 0.7903185280862973,
+      "colsample_bytree": 0.6323040854540818,
+      "reg_lambda": 0.009006703407927264,
+      "reg_alpha": 0.0020622623876558185
+    }
+  },
+  {
+    "target": "LHV",
+    "model": "GBM",
+    "params": {
+      "n_estimators": 180,
+      "learning_rate": 0.14993784794802667,
+      "max_depth": 8,
+      "subsample": 0.6877856202425462,
+      "min_samples_split": 8
+    }
+  },
+  {
+    "target": "LHV",
+    "model": "SVM",
+    "params": {
+      "C": 96.32236314096154,
+      "epsilon": 0.09644968692761197,
+      "kernel": "rbf"
+    }
+  },
+  {
+    "target": "LHV",
+    "model": "RF",
+    "params": {
+      "n_estimators": 487,
+      "max_depth": 10,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "bootstrap": true
+    }
+  },
+  {
+    "target": "LHV",
+    "model": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        50,
+        50
+      ],
+      "activation": "tanh",
+      "solver": "lbfgs",
+      "alpha": 0.04512865001834059,
+      "learning_rate": "adaptive",
+      "max_iter": 374
+    }
+  },
+  {
+    "target": "LHV",
+    "model": "KNN",
+    "params": {
+      "n_neighbors": 3,
+      "weights": "distance",
+      "p": 1
+    }
+  },
+  {
+    "target": "LHV",
+    "model": "LightGBM",
+    "params": {
+      "learning_rate": 0.17869899341568327,
+      "max_depth": 7,
+      "num_leaves": 85,
+      "n_estimators": 498,
+      "subsample": 0.8794270650636893,
+      "colsample_bytree": 0.8987291513271957
+    }
+  },
+  {
+    "target": "H2",
+    "model": "AdaBoost",
+    "params": {
+      "n_estimators": 68,
+      "learning_rate": 0.8387009318612936
+    }
+  },
+  {
+    "target": "H2",
+    "model": "XGBoost",
+    "params": {
+      "learning_rate": 0.14136673645291956,
+      "max_depth": 4,
+      "n_estimators": 434,
+      "subsample": 0.8715657469456664,
+      "colsample_bytree": 0.9328417628822896,
+      "reg_lambda": 9.421249316090295,
+      "reg_alpha": 0.0836423898640463
+    }
+  },
+  {
+    "target": "H2",
+    "model": "GBM",
+    "params": {
+      "n_estimators": 456,
+      "learning_rate": 0.05061329640527711,
+      "max_depth": 4,
+      "subsample": 0.7965522272424546,
+      "min_samples_split": 3
+    }
+  },
+  {
+    "target": "H2",
+    "model": "SVM",
+    "params": {
+      "C": 97.4752769164682,
+      "epsilon": 0.09998042832135456,
+      "kernel": "rbf"
+    }
+  },
+  {
+    "target": "H2",
+    "model": "RF",
+    "params": {
+      "n_estimators": 266,
+      "max_depth": 10,
+      "min_samples_split": 3,
+      "min_samples_leaf": 1,
+      "bootstrap": true
+    }
+  },
+  {
+    "target": "H2",
+    "model": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        50
+      ],
+      "activation": "relu",
+      "solver": "lbfgs",
+      "alpha": 0.04861755514750318,
+      "learning_rate": "adaptive",
+      "max_iter": 742
+    }
+  },
+  {
+    "target": "H2",
+    "model": "KNN",
+    "params": {
+      "n_neighbors": 3,
+      "weights": "distance",
+      "p": 1
+    }
+  },
+  {
+    "target": "H2",
+    "model": "LightGBM",
+    "params": {
+      "learning_rate": 0.15940780505369567,
+      "max_depth": 7,
+      "num_leaves": 85,
+      "n_estimators": 461,
+      "subsample": 0.6904413423350755,
+      "colsample_bytree": 0.8666695290563813
+    }
+  },
+  {
+    "target": "CO",
+    "model": "AdaBoost",
+    "params": {
+      "n_estimators": 80,
+      "learning_rate": 0.5791405304843847
+    }
+  },
+  {
+    "target": "CO",
+    "model": "XGBoost",
+    "params": {
+      "learning_rate": 0.10411904416254505,
+      "max_depth": 5,
+      "n_estimators": 296,
+      "subsample": 0.9220909795892601,
+      "colsample_bytree": 0.706715320908706,
+      "reg_lambda": 0.13926748621300222,
+      "reg_alpha": 0.2820372697999333
+    }
+  },
+  {
+    "target": "CO",
+    "model": "GBM",
+    "params": {
+      "n_estimators": 164,
+      "learning_rate": 0.04938722499592428,
+      "max_depth": 8,
+      "subsample": 0.6503935731527698,
+      "min_samples_split": 4
+    }
+  },
+  {
+    "target": "CO",
+    "model": "SVM",
+    "params": {
+      "C": 99.00597499331114,
+      "epsilon": 0.08865900387789162,
+      "kernel": "rbf"
+    }
+  },
+  {
+    "target": "CO",
+    "model": "RF",
+    "params": {
+      "n_estimators": 398,
+      "max_depth": 10,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "bootstrap": true
+    }
+  },
+  {
+    "target": "CO",
+    "model": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        100,
+        100
+      ],
+      "activation": "relu",
+      "solver": "lbfgs",
+      "alpha": 0.018729867213775023,
+      "learning_rate": "constant",
+      "max_iter": 830
+    }
+  },
+  {
+    "target": "CO",
+    "model": "KNN",
+    "params": {
+      "n_neighbors": 3,
+      "weights": "distance",
+      "p": 1
+    }
+  },
+  {
+    "target": "CO",
+    "model": "LightGBM",
+    "params": {
+      "learning_rate": 0.17346787393585328,
+      "max_depth": 7,
+      "num_leaves": 60,
+      "n_estimators": 442,
+      "subsample": 0.6864907677132952,
+      "colsample_bytree": 0.7208388772658652
+    }
+  },
+  {
+    "target": "CO2",
+    "model": "AdaBoost",
+    "params": {
+      "n_estimators": 80,
+      "learning_rate": 0.3125588193189872
+    }
+  },
+  {
+    "target": "CO2",
+    "model": "XGBoost",
+    "params": {
+      "learning_rate": 0.14232556657806855,
+      "max_depth": 6,
+      "n_estimators": 317,
+      "subsample": 0.7725724269767904,
+      "colsample_bytree": 0.6881118813135859,
+      "reg_lambda": 6.8015281636680545,
+      "reg_alpha": 0.07271064995165383
+    }
+  },
+  {
+    "target": "CO2",
+    "model": "GBM",
+    "params": {
+      "n_estimators": 471,
+      "learning_rate": 0.16646375623842175,
+      "max_depth": 5,
+      "subsample": 0.743206430971956,
+      "min_samples_split": 5
+    }
+  },
+  {
+    "target": "CO2",
+    "model": "SVM",
+    "params": {
+      "C": 99.85361273069525,
+      "epsilon": 0.07666471479367698,
+      "kernel": "rbf"
+    }
+  },
+  {
+    "target": "CO2",
+    "model": "RF",
+    "params": {
+      "n_estimators": 288,
+      "max_depth": 10,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "bootstrap": true
+    }
+  },
+  {
+    "target": "CO2",
+    "model": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        100,
+        100
+      ],
+      "activation": "relu",
+      "solver": "lbfgs",
+      "alpha": 0.03884615454026249,
+      "learning_rate": "constant",
+      "max_iter": 660
+    }
+  },
+  {
+    "target": "CO2",
+    "model": "KNN",
+    "params": {
+      "n_neighbors": 3,
+      "weights": "distance",
+      "p": 1
+    }
+  },
+  {
+    "target": "CO2",
+    "model": "LightGBM",
+    "params": {
+      "learning_rate": 0.11627024410985695,
+      "max_depth": 6,
+      "num_leaves": 55,
+      "n_estimators": 417,
+      "subsample": 0.6472691468974618,
+      "colsample_bytree": 0.6645206271510047
+    }
+  },
+  {
+    "target": "CH4",
+    "model": "AdaBoost",
+    "params": {
+      "n_estimators": 117,
+      "learning_rate": 0.3878500904303306
+    }
+  },
+  {
+    "target": "CH4",
+    "model": "XGBoost",
+    "params": {
+      "learning_rate": 0.06731280399982723,
+      "max_depth": 5,
+      "n_estimators": 289,
+      "subsample": 0.8074669805814124,
+      "colsample_bytree": 0.6006910797026602,
+      "reg_lambda": 0.9179546459272502,
+      "reg_alpha": 2.5876893616439043
+    }
+  },
+  {
+    "target": "CH4",
+    "model": "GBM",
+    "params": {
+      "n_estimators": 410,
+      "learning_rate": 0.02861470176631227,
+      "max_depth": 5,
+      "subsample": 0.6540632415494156,
+      "min_samples_split": 9
+    }
+  },
+  {
+    "target": "CH4",
+    "model": "SVM",
+    "params": {
+      "C": 99.10547319501549,
+      "epsilon": 0.07457958635182096,
+      "kernel": "rbf"
+    }
+  },
+  {
+    "target": "CH4",
+    "model": "RF",
+    "params": {
+      "n_estimators": 392,
+      "max_depth": 10,
+      "min_samples_split": 4,
+      "min_samples_leaf": 1,
+      "bootstrap": true
+    }
+  },
+  {
+    "target": "CH4",
+    "model": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        100,
+        100
+      ],
+      "activation": "relu",
+      "solver": "lbfgs",
+      "alpha": 0.0007152445725434347,
+      "learning_rate": "constant",
+      "max_iter": 638
+    }
+  },
+  {
+    "target": "CH4",
+    "model": "KNN",
+    "params": {
+      "n_neighbors": 4,
+      "weights": "distance",
+      "p": 1
+    }
+  },
+  {
+    "target": "CH4",
+    "model": "LightGBM",
+    "params": {
+      "learning_rate": 0.16656511068446878,
+      "max_depth": 9,
+      "num_leaves": 68,
+      "n_estimators": 381,
+      "subsample": 0.8889178584331143,
+      "colsample_bytree": 0.6943977872313951
+    }
+  }
+]
