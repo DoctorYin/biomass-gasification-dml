@@ -1,0 +1,25 @@
+# Only source files belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/src/
+!/src/*.py
+!/src/templates/
+!/src/templates/*.py
+!/notebooks/
+!/notebooks/*.ipynb
+!/config/
+!/config/dml.json
+!/config/hyperparameters.json
+!/optional/
+!/optional/optuna_search.py
+# Private workspace and editor artefacts
+/data/
+/work/
+/results/
+/figures/
+**/._*
+**/.DS_Store
+**/.ipynb_checkpoints/
+**/__pycache__/
